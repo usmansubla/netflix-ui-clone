@@ -1,0 +1,214 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background: black;
+}
+.main{
+    background-image: url(/assets/images/bh2.jpg );
+    background-size: max(1500px, 100vw);
+    /* background-size: 100vw; */
+    background-repeat: no-repeat;
+    background-position:center;
+    position:relative;
+    height: 80vh;
+    max-width: 100%;
+    
+    
+}
+.main .box{
+    opacity: 0.66;
+    background-color: black;
+    width: 100%;
+    height: 90vh;
+    position: absolute;
+    top: 0px;
+}
+nav{
+    margin:  auto;
+    /* background-color: red; */
+    max-width: 70vw;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 60px;
+    
+}
+nav img{
+width: 149px;
+height: 40px;
+    position: relative;
+    z-index: 1;
+}
+nav button{
+    position: relative;
+    z-index: 1;
+    /* margin: 8px; */
+}
+.hero{
+    height: calc(100% - 60px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    flex-direction: column;
+    position: relative;
+    gap: 10px;
+    padding:0px 23px;
+
+}
+.hero> :nth-child(1){
+    
+    font-weight: bolder;
+    font-size: 80px;
+    text-align: center;
+    
+}
+.hero>:nth-child(2){
+    
+    font-weight: bolder;
+    font-size: 80px;
+    text-align: center;
+}
+
+.hero>:nth-child(3){
+    font-size: 30px;
+    text-align: center;
+}
+
+.hero>:nth-child(4){
+    font-size: 20px;
+    margin-top: 20px;
+    text-align: center;
+}
+.seperation{
+    height: 5px;
+    background-color: gray;
+    
+}
+.btn{
+    background-color:  rgba(23, 23, 23, 0.88);
+    font-weight: bold;
+    padding: 7px 24px;
+    border-radius: 7px;
+    border: none;
+    color: white;
+    border: 1px solid rgba(247, 238, 238, 0.7);
+}
+.btn-red-sm{
+    font-weight: bold;
+    
+    color: white;
+    background-color: red;
+}
+.btn-red{
+    font-weight: bold;
+    font-size: 20px;
+    color: white;
+    background-color: red;
+    padding: 8px 21px;
+}
+.hero input {
+    font-weight: bold;
+    font-size: 14px;
+    color: white;
+    padding: 8px 116px 11px 8px;
+    background-color: rgba(23, 23, 23, 0.2);
+    border-radius: 4px;
+    border: 1px solid rgba(247, 238, 238, 0.7);
+}
+.btn-red:hover,.btn-red-sm:hover{
+    background-color: rgb(198, 5, 5);
+}
+.hero-buttons{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 13px;
+}
+.slide{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin: 20px auto;
+    gap: 30px;
+    
+}
+.slide img{
+    border-radius:10px ;
+}
+.trending{
+    font-size: 24px;
+    color: white;
+    /* height: 32px; */
+    padding: 19px 0px 0px 208px;
+    margin-top: 30px;
+    font-weight: bolder;
+    font-family: sans-serif;
+    max-width: 60vw;
+}
+.reasons{
+
+    font-size: 24px;
+    color: white;
+    height: 32px;
+    padding: 19px 0px 0px 208px;
+    margin-top: 30px;
+    font-weight: bolder;
+    font-family: sans-serif;
+}
+.second-slide h2{
+    font-size: 38px;
+    font-weight: bolder;
+    margin-bottom: 30px;
+    font-family: sans-serif;
+    
+}
+.second-slide{
+    background-color: black;
+    color: white;
+    padding: 34px;
+    text-align: center;
+    
+ 
+}
+.boxes:hover{
+    background-color: #414141;
+    background-color: red;
+}
+.boxes{
+    /* transition: all 0.25s ease-in; */
+    display: flex;
+    background-color: #2d2d2d;
+   padding: 34px;
+   width: 80%;
+   margin: 10px auto;
+   justify-content: space-between;
+   font-size: 24px;
+   font-weight: bolder;
+}
+
+.footer{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 40px;
+   max-width: 60vw;
+   margin: 10px auto;
+
+}
+.footer ul li{
+    color: white;
+    padding: 5px;
+    list-style: none;
+    font-size: 15px;
+}
+a {
+    text-decoration: none;
+  }
+  footer>div{
+    padding: 20px;
+    color: white;
+    font-size: 16px;
+  }
